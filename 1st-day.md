@@ -3,6 +3,12 @@
 
 PostsController作成
 
+目的
+----
+
+- rbenvを理解してもらう
+- railsでひな形(not scaffold)の作成をやってみる
+
 手順
 ----
 AmazonLinux上でのインストール
@@ -15,7 +21,7 @@ sudo yum -y sqlite-devel postgresql9-devel
 
 git clone git://github.com/sstephenson/rbenv.git ~/.rbenv
 git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
-(git clone git://github.com/jamis/rbenv-gemset.git ~/.rbenv/plugins/rbenv-gemset)
+git clone git://github.com/jamis/rbenv-gemset.git ~/.rbenv/plugins/rbenv-gemset
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
 echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 exec $SHELL -l
