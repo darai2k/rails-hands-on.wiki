@@ -81,6 +81,7 @@ git commit -m 'remove defaults files'
 Postモデルを作成し、マイグレーションをします
 ```sh
 bundle exec rails g model post title:string body:text
+# *には日付が入ります。説明のため*化してますが、適切なものに読み替えてください。
 vim db/migrate/*_create_posts.rb
 ```
 
