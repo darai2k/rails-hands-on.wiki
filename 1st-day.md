@@ -1,24 +1,27 @@
-どこまでやるか
-----
+## どこまでやるか
 
 PostsController作成
 
-目的
-----
+## 目的
+
 
 - rbenvを理解してもらう
 - railsでひな形(not scaffold)の作成をやってみる
 
-手順
-----
-AmazonLinux上でのインストール
+## 準備
+
+### 依存ライブラリのインストール
 
 ```sh
 sudo yum -y update
 sudo yum -y groupinstall "Development Tools"
 sudo yum -y install zlib zlib-devel libxml2 libxml2-devel libxslt-devel readline readline-devel openssl openssl-devel # このへん入ってれば最低限
 sudo yum -y sqlite-devel postgresql9-devel
+```
 
+### rbenvでrubyのインストール
+
+```
 git clone git://github.com/sstephenson/rbenv.git ~/.rbenv
 git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 git clone git://github.com/jamis/rbenv-gemset.git ~/.rbenv/plugins/rbenv-gemset
@@ -30,13 +33,13 @@ rbenv rehash
 rbenv global 1.9.3-p374
 ```
 
-ビルドオプションも設定可能(例: Mac+homebrewを利用している場合)
+### ビルドオプションも設定可能(例: Mac+homebrewを利用している場合)
 
 ```sh
 CONFIGURE_OPTS="--with-readline-dir=/Users/darai/src/homebrew/ --with-openssl-dir=/Users/darai/src/homebrew" rbenv install 1.9.3-p374
 ```
 
-Railsのインストール
+### Railsのインストール
 
 ```
 gem install rails
@@ -44,7 +47,7 @@ rbenv rehash
 rails new rails-hands-on -T --skip-bundle
 cd rails-hands-on
 
-# 初期準備
+### 初期準備
 git init
 echo '/vendor/bundle' >> .gitignore
 echo '.rbenv-gemsets' >> .gitignore
@@ -66,11 +69,11 @@ git commit -m 'initial commit'
 bundle exec rails s
 ```
 
-はじめのいっぽ
+## はじめのいっぽ
 
-投稿/表示をするためのモデル/コントローラーを作ります
+- 投稿/表示をするためのモデル/コントローラーを作ります
 
-デフォルトで存在する不必要なファイルを削除します
+### デフォルトで存在する不必要なファイルを削除します
 
 ```sh
 git rm public/index.html
@@ -78,13 +81,13 @@ git rm app/assets/images/rails.png
 git commit -m 'remove defaults files'
 ```
 
-Postモデルを作成し、マイグレーションをします
+### Postモデルを作成し、マイグレーションをします
+
 ```sh
 bundle exec rails g model post title:string body:text
 # *には日付が入ります。説明のため*化してますが、適切なものに読み替えてください。
 vim db/migrate/*_create_posts.rb
 ```
-
 
 ```ruby
 def change
@@ -103,7 +106,8 @@ git add .
 git commit -m 'create post model'
 ```
 
-ルーティングを修正します
+### ルーティングを修正します
+
 ```sh
 bundle exec rake routes
 vim config/routes.rb
@@ -121,7 +125,7 @@ git add config/routes.rb
 git commit -m 'add posts routing'
 ```
 
-Postsコントローラーを作成しアクションメソッドを作成します
+### Postsコントローラーを作成しアクションメソッドを作成します
 
 ```sh
 bundle exec rails g controller posts
@@ -131,7 +135,7 @@ git add .
 git commit -m 'add posts controller'
 ```
 
-ルートパスを設定します
+### ルートパスを設定します
 
 ```sh
 vim config/routes.rb
