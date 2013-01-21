@@ -58,6 +58,7 @@ gem install bundler
 
 vim Gemfile
 + gem 'haml-rails'
++ gem 'therubyracer'
 + group :development, :test do
 +   gem 'rspec-rails'
 + end
