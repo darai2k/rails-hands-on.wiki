@@ -157,3 +157,16 @@ vim config/routes.rb
 git add .
 git commit -m 'add root path routing'
 ```
+
+### テンプレートの追加
+
+```sh
+vim app/view/posts/index.html.haml
+```
+
+[app/view/posts/index.html.haml](https://github.com/darai2k/rails-hands-on/tree/9adef8d72251d9627b1cc53fdd03f857bf679c8f)
+
+```sh
+git add .
+git commit -m 'add template posts#index'
+```
