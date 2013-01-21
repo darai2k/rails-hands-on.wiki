@@ -64,10 +64,10 @@ vim Gemfile
 + end
 
 bundle install --path vendor/bundle
-bundle exec rails g rspec:install
+bundle exec rails generate rspec:install
 git add .
 git commit -m 'initial commit'
-bundle exec rails s
+bundle exec rails server
 ```
 
 ## はじめのいっぽ
@@ -85,7 +85,7 @@ git commit -m 'remove defaults files'
 ### Postモデルを作成し、マイグレーションをします
 
 ```sh
-bundle exec rails g model post title:string body:text
+bundle exec rails generate model post title:string body:text
 # *には日付が入ります。説明のため*化してますが、適切なものに読み替えてください。
 vim db/migrate/*_create_posts.rb
 ```
@@ -129,13 +129,13 @@ git commit -m 'add posts routing'
 ### Postsコントローラーを作成しアクションメソッドを作成します
 
 ```sh
-bundle exec rails g controller posts
+bundle exec rails generate controller posts
 vim app/controllers/posts_controller.rb
 ```
 [app/controllers/posts_controller.rb](https://github.com/darai2k/rails-hands-on/blob/0258c7946ae0fc58b7b437cebb9bb5422af2f912/app/controllers/posts_controller.rb)
 
 ```sh
-bundle exec rails s #=> localhost:3000/posts
+bundle exec rails server #=> localhost:3000/posts
 git add .
 git commit -m 'add posts controller'
 ```
