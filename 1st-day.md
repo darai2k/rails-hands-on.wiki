@@ -131,6 +131,10 @@ git commit -m 'add posts routing'
 ```sh
 bundle exec rails g controller posts
 vim app/controllers/posts_controller.rb
+```
+[app/controllers/posts_controller.rb](https://github.com/darai2k/rails-hands-on/blob/0258c7946ae0fc58b7b437cebb9bb5422af2f912/app/controllers/posts_controller.rb)
+
+```sh
 bundle exec rails s #=> localhost:3000/posts
 git add .
 git commit -m 'add posts controller'
