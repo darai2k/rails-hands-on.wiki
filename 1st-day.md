@@ -33,12 +33,6 @@ rbenv rehash
 rbenv global 1.9.3-p374
 ```
 
-### ビルドオプションも設定可能(例: Mac+homebrewを利用している場合)
-
-```sh
-CONFIGURE_OPTS="--with-readline-dir=/Users/darai/src/homebrew/ --with-openssl-dir=/Users/darai/src/homebrew" rbenv install 1.9.3-p374
-```
-
 ### Railsのインストール
 
 ```
