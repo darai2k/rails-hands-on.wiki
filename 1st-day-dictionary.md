@@ -15,9 +15,7 @@ Rubyのライブラリは殆どの場合、`gem`として公開されている�
 
 通常ユーザーのホームディレクトリ以下にインストールして利用する。
 
-`Ruby`はディストリビューションなどによってデフォルトが1.8系だったりするので
-
-`rbenv`や`rvm`を利用して1.9系のものを入れるのが主流になっている。
+`Ruby`はディストリビューションなどによってデフォルトが1.8系だったりするので`rbenv`や`rvm`を利用して1.9系のものを入れるのが主流になっている。
 
 また、デフォルトだとgemをインストールする際にsudo権限が必要になるため、セキュリティ的にもこれらを利用したほうが安全になる。
 
@@ -40,8 +38,7 @@ CONFIGURE_OPTS="--with-readline-dir=/Users/darai/src/homebrew/ --with-openssl-di
 
 ### bundle と Gemfile
 
-`Gemfile`に利用するライブラリのソース(通常は`:rubygems`)とライブラリを記載することにより、`bundle`コマンドを利用してライブラリの
-管理をすることができる。
+`Gemfile`に利用するライブラリのソース(通常は`:rubygems`)とライブラリを記載することにより、`bundle`コマンドを利用してライブラリの管理をすることができる。
 
 `bundle install`の際に`--path vendor/bundle`等を指定し、指定のディレクトリにインストールすることにより、グローバルな環境を
 汚さずにライブラリを利用することができる。
@@ -81,7 +78,7 @@ CONFIGURE_OPTS="--with-readline-dir=/Users/darai/src/homebrew/ --with-openssl-di
 
 「規約に従うことにより、開発者の設定の負担を減らす」という概念で、Railsの中でも特に重要なものとして扱われることが多い。
 
-慣れないうちは覚えることが多く、大変に感じるが、慣れてくると設定等の手間が非常に省けます。
+慣れないうちは覚えることが多く大変に感じるが、慣れてくると設定等の手間が非常に省けます。
 
 例
 - テーブル名
@@ -103,9 +100,9 @@ Railsではルーティングで`:resources posts`などと定義すると自動
 - [Rails Routing from the Outside In](http://guides.rubyonrails.org/routing.html)
 - [REST - Wikipedia](http://ja.wikipedia.org/wiki/REST)
 
-### ジェネレーター
+### rails generate
 
-`rails generate`コマンド
+ジェネレーター
 
 対象のコントローラーやモデルだけでなく、`spec`や`view`、マイグレーションファイル等も作成してくれるため、非常に便利です。
 
