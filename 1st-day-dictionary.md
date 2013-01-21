@@ -2,7 +2,6 @@
 ### gem
 
 PHPでいう`pear`のようなもの。
-
 誰でも登録、公開ができる。
 
 Rubyのライブラリは殆どの場合、`gem`として公開されている。
@@ -21,7 +20,22 @@ Rubyのライブラリは殆どの場合、`gem`として公開されている�
 
 また、デフォルトだとgemをインストールする際にsudo権限が必要になるため、セキュリティ的にもこれらを利用したほうが安全になる。
 
+`rbenv`だけではバージョンの切り替えしか行わないため、`ruby-build`も合わせて利用することが一般的となっています。
+
+今回のハンズオンでは`rbenv-gemset`も使って、`gemset`の切り替えも行なっています。
+
 `rbenv`のほうが`rvm`と比べてシンプルな構成になっている。
+
+よく使うコマンド
+- `rbenv install 1.9.3-p374`
+- `rbenv global 1.9.3-p374`
+- `rbenv local 1.9.3-p374`
+
+インストール時にはビルドオプションも設定可能(例: Mac+homebrewを利用している場合)
+
+```sh
+CONFIGURE_OPTS="--with-readline-dir=/Users/darai/src/homebrew/ --with-openssl-dir=/Users/darai/src/homebrew" rbenv install 1.9.3-p374
+```
 
 ### bundle と Gemfile
 
@@ -142,4 +156,3 @@ svn:ignoreみたいな
 通常、プロジェクト以下においてありますが、ユーザーごと(`$HOME/.gitignore`など)でも設定することが可能です
 
 例)利用しているエディタ特有のファイルなどはユーザーの設定におくなど
-
