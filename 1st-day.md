@@ -164,7 +164,7 @@ git commit -m 'add root path routing'
 vim app/view/posts/index.html.haml
 ```
 
-[app/view/posts/index.html.haml](https://github.com/darai2k/rails-hands-on/tree/9adef8d72251d9627b1cc53fdd03f857bf679c8f)
+[app/view/posts/index.html.haml](https://github.com/darai2k/rails-hands-on/blob/9adef8d72251d9627b1cc53fdd03f857bf679c8f/app/views/posts/index.html.haml)
 
 ```sh
 git add .
