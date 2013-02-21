@@ -5,5 +5,5 @@
 
 ## 用語集
 
-[[1st-day-dictionary]]
-[[2nd-day-dictionary]]
+- [[1st-day-dictionary]]
+- [[2nd-day-dictionary]]
