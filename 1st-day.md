@@ -33,9 +33,10 @@ git clone git://github.com/jamis/rbenv-gemset.git ~/.rbenv/plugins/rbenv-gemset
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
 echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 exec $SHELL -l
-rbenv install 1.9.3-p374
+rbenv -l
+rbenv install 1.9.3-p392
 rbenv rehash
-rbenv global 1.9.3-p374
+rbenv global 1.9.3-p392
 ```
 
 ### Railsのインストール
