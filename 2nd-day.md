@@ -11,6 +11,7 @@
 
 準備
 ----
+1日目までのAMI(aws-dev-all) -> ami-afdd5dae
 
 Githubアカウントをリポジトリのコントリビュータに登録
 
