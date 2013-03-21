@@ -34,7 +34,8 @@ AとBで各作業を交代しながらやる感じで
 `git`はブランチ作成のコストがとても低い(ぽんぽん作ってぽんぽん消せる)のでどんどん使って行きましょう(※マージを忘れず)
 
 ```
-$ git checkout -b develop-{名前}
+$ git branch develop-{名前} 1st-day
+$ git checkout develop-{名前}
 ```
 
 リモートブランチのpush (A,B)
