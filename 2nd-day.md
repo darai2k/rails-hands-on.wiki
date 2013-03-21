@@ -17,9 +17,9 @@ Githubアカウントをリポジトリのコントリビュータに登録
 
 インスタンスログイン後に今回のリポジトリを取得
 
-```sh
+``` sh
 $ rm -rf rails-hands-on
-``` 
+```
 
 鍵の作成・アカウントへの登録[参考](https://help.github.com/articles/generating-ssh-keys)
 
