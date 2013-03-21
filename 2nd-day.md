@@ -19,11 +19,9 @@ Githubアカウントをリポジトリのコントリビュータに登録
 
 ```sh
 $ rm -rf rails-hands-on
-$ ssh-keygen -t rsa
-```
+``` 
 
-作成した公開鍵をGithubの`Account Settings` -> `SSH Keys` -> `Add SSH key`から登録
-- あとから分かる名前にしておかないといざ消す時に大変です
+鍵の作成・アカウントへの登録[参考](https://help.github.com/articles/generating-ssh-keys)
 
 ``` sh
 $ git clone git@github.com:darai2k/rails-hands-on.git
