@@ -47,7 +47,7 @@ AとBで各作業を交代しながらやる感じで
 
 `git`はブランチ作成のコストがとても低い(ぽんぽん作ってぽんぽん消せる)のでどんどん使って行きましょう(※マージを忘れず)
 
-```
+``` sh
 $ git branch develop-{名前} 1st-day
 $ git checkout develop-{名前}
 ```
@@ -55,7 +55,7 @@ $ git checkout develop-{名前}
 リモートブランチのpush (A,B)
 ----
 
-```
+``` sh
 $ git push origin develop-{名前}
 ```
 
@@ -66,7 +66,7 @@ Aさんドライバー、Bさんナビゲーター
 
 プッシュしないでローカルのみで簡潔するブランチ
 
-```
+``` sh
 $ git checkout -b add-new
 ```
 
@@ -80,7 +80,7 @@ $ git checkout -b add-new
 作業ブランチのマージ (A)
 ----
 
-```
+``` sh
 $ git checokout develop-{名前}
 $ git merge add-new
 $ git branch -d add-new
@@ -89,7 +89,7 @@ $ git branch -d add-new
 リポジトリへのpush (A)
 ----
 
-```
+``` sh
 $ git push origin develop-{名前}
 ```
 
@@ -118,13 +118,13 @@ Aさんドライバー、Bさんナビゲーター
 取り込んだ内容でローカルを更新 (B)
 ----
 
-```
+``` sh
 $ git checkout develop-{名前}
 $ git fetch
 $ git merge origin/develop-{名前}
 ```
 
-```
+``` sh
 $ git log --graph
 ```
 
@@ -133,7 +133,7 @@ $ git log --graph
 
 プッシュしないでローカルのみで簡潔するブランチ
 
-```
+``` sh
 $ git checkout -b add-edit
 ```
 
@@ -148,7 +148,7 @@ $ git checkout -b add-edit
 作業ブランチのマージ (B)
 ----
 
-```
+``` sh
 $ git checokout develop-{名前}
 $ git merge add-edit
 $ git branch -d add-edit
@@ -157,7 +157,7 @@ $ git branch -d add-edit
 リポジトリへのpush (B)
 ----
 
-```
+``` sh
 $ git push origin develop-{名前}
 ```
 
