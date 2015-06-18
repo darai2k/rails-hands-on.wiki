@@ -21,6 +21,7 @@ PostsController作成
 sudo yum -y update
 sudo yum -y groupinstall "Development Tools"
 sudo yum -y install zlib zlib-devel libxml2 libxml2-devel libxslt-devel readline readline-devel openssl openssl-devel # このへん入ってれば最低限
+sudo yum -y install libyaml-devel libffi-devel # これもいるらしい
 sudo yum -y install sqlite-devel postgresql9-devel
 ```
 
